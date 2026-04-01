@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(vercel --version)",
+      "Bash(vercel whoami:*)",
+      "Bash(curl -I https://vercel.com)",
+      "Bash(curl -I https://github.com)",
+      "Bash(nslookup vercel.com)",
+      "Bash(npm run:*)",
+      "Bash(find \"E:\\\\New folder \\(2\\)\\\\devlify\" -type f -name \"*\")",
+      "Bash(find \"E:\\\\New folder \\(2\\)\\\\devlify/src\" -type f)",
+      "Bash(grep -E '\\\\.\\(tsx|ts|css|json\\)$')",
+      "Bash(find \"E:\\\\New folder \\(2\\)\\\\devlify\" -maxdepth 2 -type f \\\\\\( -name \"*.json\" -o -name \"*.js\" -o -name \"*.md\" \\\\\\))",
+      "Bash(npx vercel:*)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
