@@ -20,6 +20,7 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  // Detect which section is under the navbar
   useEffect(() => {
     const sections = document.querySelectorAll('[data-nav-theme]')
     if (!sections.length) return
@@ -57,7 +58,7 @@ export default function Navbar() {
       <nav
         className="fixed top-0 left-0 right-0 z-50 transition-all duration-500"
         style={{
-          padding: scrolled ? '0.9rem 1.25rem' : '1.4rem 1.25rem',
+          padding: scrolled ? '0.9rem 2rem' : '1.6rem 2rem',
           background: bgColor,
           backdropFilter: scrolled ? 'blur(16px)' : 'none',
           borderBottom: scrolled ? `1px solid ${borderColor}` : 'none',
@@ -112,7 +113,7 @@ export default function Navbar() {
             ))}
           </ul>
 
-          {/* Desktop CTA button */}
+          {/* CTA button */}
           <Link
             href="/contact"
             className="hidden md:flex btn-primary"
@@ -121,16 +122,16 @@ export default function Navbar() {
             Start a project
           </Link>
 
-          {/* Mobile hamburger toggle */}
+          {/* Mobile toggle */}
           <button
-            className="flex md:hidden flex-col gap-1.5 p-2"
+            className="md:hidden flex flex-col gap-1.5 p-2"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
           >
             {[0, 1, 2].map((i) => (
               <span
                 key={i}
-                className="block w-5 h-px"
+                className="block w-5 h-px transition-all duration-300"
                 style={{
                   background: textColor,
                   opacity: i === 1 && menuOpen ? 0 : 1,
@@ -139,16 +140,15 @@ export default function Navbar() {
                       : i === 2 ? 'rotate(-45deg) translate(3px, -3px)'
                       : 'none'
                     : 'none',
-                  transition: 'background 0.4s ease, transform 0.3s ease, opacity 0.3s ease',
+                  transition: 'color 0.4s ease, transform 0.3s ease, opacity 0.3s ease',
                 }}
               />
             ))}
           </button>
-
         </div>
       </nav>
 
-      {/* Mobile full-screen menu */}
+      {/* Mobile menu */}
       <div
         className={`fixed inset-0 z-40 transition-all duration-500 ${menuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}
         style={{ background: '#000000' }}

@@ -1,4 +1,4 @@
-
+import vpaay from '@/assets/vpaay.png'
 export interface Project {
   id: string
   title: string
@@ -21,7 +21,7 @@ export const projects: Project[] = [
     description:
       'An intelligent study companion that generates personalized quizzes, flashcards, and summaries from any document or textbook. Powered by GPT-4 with a vector database for semantic search across your study materials.',
     tags: ['AI', 'EdTech', 'SaaS', 'React', 'OpenAI'],
-    image: '/assets/ai-study-genius.png',
+    image: '/assets/ai-study-genius.PNG',
     color: '#c8ff00',
     featured: true,
     link: 'https://ai-study-genius-frontend.vercel.app',
@@ -34,7 +34,7 @@ export const projects: Project[] = [
     description:
       'A seamless peer-to-peer payment platform with instant transfers, split bills, QR payments, and smart spending analytics. Built with Flutter for cross-platform delivery and Node.js microservices backend.',
     tags: ['FinTech', 'Flutter', 'Mobile', 'Node.js', 'Payments'],
-    image: '/assets/vpaay.png',
+    image: '/assets/vpaay.PNG',
     color: '#6ee7b7',
     featured: true,
     link: 'https://vyaparapp.in',
@@ -47,7 +47,7 @@ export const projects: Project[] = [
     description:
       'A community-driven marketplace for buying and selling second-hand items. Features AI-powered pricing suggestions, in-app chat, and real-time notifications. Hyper-local discovery with map-based browsing.',
     tags: ['Marketplace', 'Flutter', 'Social', 'MongoDB', 'AWS'],
-    image: '/assets/bukkad.png',
+    image: '/assets/bukkad.PNG',
     color: '#f59e0b',
     featured: true,
     link: 'https://bukkad.com',
@@ -72,7 +72,7 @@ export const projects: Project[] = [
     description:
       'An enterprise-grade AI agent platform that automates complex multi-step business workflows. Integrates with 50+ tools, supports LLM fine-tuning, and includes a no-code workflow builder for non-technical teams.',
     tags: ['AI Agents', 'LLM', 'Enterprise', 'Python', 'Pinecone'],
-    image: '/assets/cyreneai.jpg',
+    image: '/assets/cyreneai.JPG',
     color: '#a78bfa',
     featured: true,
     link: 'https://cyreneai.com',
@@ -85,7 +85,7 @@ export const projects: Project[] = [
     description:
       'A managed cloud platform built for developers with one-click deployments, auto-scaling, built-in CI/CD, and real-time observability. Competing with Vercel and Railway with Europe-first pricing and latency.',
     tags: ['DevOps', 'Cloud', 'SaaS', 'Docker', 'AWS', 'CI/CD'],
-    image: '/assets/horone.png',
+    image: '/assets/horone.PNG',
     color: '#38bdf8',
     featured: true,
     link: 'https://hrone.cloud',
@@ -98,7 +98,7 @@ export const projects: Project[] = [
     description:
       'A minimalist habit and goal tracker designed specifically for early-stage startup founders. Track daily rituals, celebrate streaks, and build routines that compound — with AI insights on your productivity patterns.',
     tags: ['Productivity', 'AI', 'Mobile', 'Flutter', 'Firebase'],
-    image: '/assets/first500.png',
+    image: '/assets/first500.PNG',
     color: '#fb7185',
     link: 'https://first500days.com',
   },
@@ -110,7 +110,7 @@ export const projects: Project[] = [
     description:
       'A comprehensive platform for freelancers and micro-startups to manage clients, invoices, proposals, contracts, and time tracking in one unified workspace. Built with Next.js and a real-time collaboration layer.',
     tags: ['SaaS', 'Productivity', 'Next.js', 'Full Stack', 'B2B'],
-    image: '/assets/eagle.png',
+    image: '/assets/eagle.PNG',
     color: '#34d399',
     link: 'https://www.eaglex.co.in',
   },
